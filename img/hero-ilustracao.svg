@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d">
+  <title id="t">Ilustração de notebook com landing page</title>
+  <desc id="d">Notebook exibindo uma landing page com gráfico de crescimento e o farol da Farol Digital.</desc>
+  <circle cx="270" cy="170" r="150" fill="#FDF1CF"/>
+  <!-- tela -->
+  <g transform="rotate(-6 250 180)">
+    <rect x="110" y="60" width="290" height="190" rx="14" fill="#1B3358"/>
+    <rect x="124" y="74" width="262" height="162" rx="6" fill="#F4F6FA"/>
+    <rect x="124" y="74" width="262" height="20" rx="6" fill="#E3E8F1"/>
+    <circle cx="136" cy="84" r="3.5" fill="#F5B82E"/>
+    <circle cx="148" cy="84" r="3.5" fill="#C9D2E1"/>
+    <circle cx="160" cy="84" r="3.5" fill="#C9D2E1"/>
+    <rect x="140" y="108" width="120" height="10" rx="5" fill="#C9D2E1"/>
+    <rect x="140" y="126" width="90" height="10" rx="5" fill="#C9D2E1"/>
+    <rect x="140" y="144" width="105" height="10" rx="5" fill="#C9D2E1"/>
+    <rect x="150" y="196" width="16" height="22" rx="2" fill="#8FA3C3"/>
+    <rect x="174" y="184" width="16" height="34" rx="2" fill="#8FA3C3"/>
+    <rect x="198" y="170" width="16" height="48" rx="2" fill="#5D7AA6"/>
+    <rect x="222" y="156" width="16" height="62" rx="2" fill="#1B3358"/>
+    <!-- farol na tela -->
+    <g transform="translate(292 112) scale(1.35)">
+      <polygon points="23,13 2,6 2,22" fill="#FBDC93"/>
+      <polygon points="41,13 62,6 62,22" fill="#FBDC93"/>
+      <polygon points="32,1 24,7 40,7" fill="#1B3358"/>
+      <rect x="23" y="7" width="18" height="12" rx="2" fill="#1B3358"/>
+      <rect x="26" y="9.5" width="12" height="7" rx="1" fill="#F5B82E"/>
+      <polygon points="24,20 40,20 45,58 19,58" fill="#1B3358"/>
+      <polygon points="23.2,27 40.8,27 41.6,33 22.4,33" fill="#FFFFFF"/>
+      <polygon points="21.8,39 42.2,39 43,45 21,45" fill="#FFFFFF"/>
+      <rect x="14" y="57" width="36" height="5" rx="2.5" fill="#1B3358"/>
+    </g>
+  </g>
+  <!-- base do notebook -->
+  <path d="M70 282 L420 246 L436 262 Q438 270 428 272 L92 306 Q80 307 76 300 Z" fill="#C9D2E1"/>
+  <path d="M200 272 L280 264 L282 270 L204 278 Z" fill="#8FA3C3"/>
+</svg>

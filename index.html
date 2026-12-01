@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farol Digital | Landing pages que geram clientes</title>
+  <meta name="description" content="A Farol Digital cria landing pages profissionais e acessíveis para pequenos negócios locais: salões de beleza, clínicas, academias, autoescolas e estúdios de tatuagem.">
+  <meta name="theme-color" content="#1B3358">
+  <link rel="icon" href="img/farol-icone.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Ícones reutilizados na página (sprite SVG) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="icone-tesoura" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></g></symbol>
+    <symbol id="icone-clinica" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+    <symbol id="icone-academia" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 12h10"/><rect x="4" y="7" width="3" height="10" rx="1"/><rect x="17" y="7" width="3" height="10" rx="1"/><path d="M2 10v4M22 10v4"/></g></symbol>
+    <symbol id="icone-carro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></g></symbol>
+    <symbol id="icone-tatuagem" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 4 6 6"/><path d="M17 7 8 16l-2 2"/><path d="m11 7 6 6"/><path d="m6 18-3 3"/><path d="M8 16l-2-2"/></g></symbol>
+    <symbol id="icone-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="icone-enviar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></g></symbol>
+    <symbol id="icone-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></symbol>
+    <symbol id="icone-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="icone-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6.5c0-.7.5-1 1-1h2V2h-3a4 4 0 0 0-4 4v2H8v3.5h2V22h4V11.5h2.7L17 8h-3Z"/></symbol>
+    <symbol id="icone-email" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="icone-local" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  </svg>
+
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== CABEÇALHO E NAVEGAÇÃO (RF01, RF09) ===== -->
+  <header class="cabecalho" id="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="#inicio" class="logo" aria-label="Farol Digital, voltar ao início">
+        <img src="img/farol-icone.svg" alt="" width="44" height="44">
+        <span class="logo__texto">Farol <span class="logo__destaque">Digital</span></span>
+      </a>
+
+      <button class="menu-botao" id="menu-botao" type="button"
+              aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+        <ul class="menu__lista">
+          <li><a class="menu__link" href="#inicio">Início</a></li>
+          <li><a class="menu__link" href="#servicos">Serviços</a></li>
+          <li><a class="menu__link" href="#planos">Planos</a></li>
+          <li><a class="menu__link" href="#contato">Contato</a></li>
+          <li><a class="botao botao--amarelo botao--pequeno" href="#contato">Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===== TELA 1: PÁGINA INICIAL (RF01) ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero__conteudo">
+        <div class="hero__texto">
+          <h1 id="hero-titulo">Sua empresa merece ser encontrada.</h1>
+          <p class="hero__descricao">Criamos landing pages profissionais para pequenos negócios que desejam conquistar mais clientes pela internet.</p>
+          <div class="hero__acoes">
+            <a class="botao botao--amarelo" href="#contato">Solicitar orçamento</a>
+            <a class="botao botao--contorno" href="#servicos">Conhecer serviços</a>
+          </div>
+        </div>
+        <div class="hero__imagem">
+          <img src="img/hero-ilustracao.svg" width="480" height="360"
+               alt="Notebook exibindo uma landing page com gráfico de crescimento e o farol da Farol Digital">
+        </div>
+      </div>
+      <svg class="hero__onda" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 40 C 360 90 720 0 1080 30 S 1440 50 1440 50 V80 H0 Z" fill="#2E4F7F" opacity=".35"/>
+        <path d="M0 55 C 400 20 800 90 1440 45 V80 H0 Z" fill="#1B3358"/>
+      </svg>
+    </section>
+
+    <!-- ===== TELA 2: SERVIÇOS E MODELOS (RF02, RF03) ===== -->
+    <section class="secao" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <h2 id="servicos-titulo">Nossos serviços</h2>
+          <p>Landing pages personalizadas para o seu tipo de negócio.</p>
+        </header>
+
+        <ul class="servicos-lista">
+          <li class="servico">
+            <h3>Página de apresentação</h3>
+            <p>Desenvolvemos uma página comercial clara, com a cara do seu negócio, pronta para celular e computador.</p>
+          </li>
+          <li class="servico">
+            <h3>Informações organizadas</h3>
+            <p>Reunimos serviços, preços, horários e endereço em um só lugar, fácil de encontrar e de compartilhar.</p>
+          </li>
+          <li class="servico">
+            <h3>Contato facilitado</h3>
+            <p>Incluímos formulário e botão de WhatsApp para que o visitante peça orçamento em poucos segundos.</p>
+          </li>
+        </ul>
+
+        <h3 class="subtitulo" id="modelos-titulo">Modelos por segmento</h3>
+        <ul class="modelos" aria-labelledby="modelos-titulo">
+          <li class="cartao-modelo">
+            <svg class="cartao-modelo__icone" aria-hidden="true"><use href="#icone-tesoura"/></svg>
+            <h4>Salão de Beleza</h4>
+            <button class="botao botao--azul botao--pequeno" type="button" data-modelo="salao">Ver modelo<span class="visualmente-oculto"> de Salão de Beleza</span></button>
+          </li>
+          <li class="cartao-modelo">
+            <svg class="cartao-modelo__icone" aria-hidden="true"><use href="#icone-clinica"/></svg>
+            <h4>Clínica</h4>
+            <button class="botao botao--azul botao--pequeno" type="button" data-modelo="clinica">Ver modelo<span class="visualmente-oculto"> de Clínica</span></button>
+          </li>
+          <li class="cartao-modelo">
+            <svg class="cartao-modelo__icone" aria-hidden="true"><use href="#icone-academia"/></svg>
+            <h4>Academia</h4>
+            <button class="botao botao--azul botao--pequeno" type="button" data-modelo="academia">Ver modelo<span class="visualmente-oculto"> de Academia</span></button>
+          </li>
+          <li class="cartao-modelo">
+            <svg class="cartao-modelo__icone" aria-hidden="true"><use href="#icone-carro"/></svg>
+            <h4>Autoescola</h4>
+            <button class="botao botao--azul botao--pequeno" type="button" data-modelo="autoescola">Ver modelo<span class="visualmente-oculto"> de Autoescola</span></button>
+          </li>
+          <li class="cartao-modelo">
+            <svg class="cartao-modelo__icone" aria-hidden="true"><use href="#icone-tatuagem"/></svg>
+            <h4>Estúdio de Tatuagem</h4>
+            <button class="botao botao--azul botao--pequeno" type="button" data-modelo="tatuagem">Ver modelo<span class="visualmente-oculto"> de Estúdio de Tatuagem</span></button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== TELA 3: PLANOS E PREÇOS (RF04) ===== -->
+    <section class="secao secao--clara" id="planos" aria-labelledby="planos-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <h2 id="planos-titulo">Nossos planos</h2>
+          <p>Escolha a opção ideal para o seu negócio.</p>
+        </header>
+
+        <div class="planos">
+          <article class="plano" aria-labelledby="plano-essencial">
+            <h3 class="plano__nome" id="plano-essencial">Essencial</h3>
+            <p class="plano__preco">R$ 590,00 <span>pagamento único</span></p>
+            <ul class="plano__itens">
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>1 modelo de página</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Formulário de contato</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Botão do WhatsApp</li>
+            </ul>
+            <a class="botao botao--azul" href="#contato" data-plano="Essencial">Solicitar plano<span class="visualmente-oculto"> Essencial</span></a>
+          </article>
+
+          <article class="plano plano--destaque" aria-labelledby="plano-completo">
+            <p class="plano__selo">Mais escolhido</p>
+            <h3 class="plano__nome" id="plano-completo">Completo</h3>
+            <p class="plano__preco">R$ 990,00 <span>pagamento único</span></p>
+            <ul class="plano__itens">
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Tudo do Essencial</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Galeria de fotos</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Depoimentos</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>30 dias de ajustes</li>
+            </ul>
+            <a class="botao botao--amarelo" href="#contato" data-plano="Completo">Solicitar plano<span class="visualmente-oculto"> Completo</span></a>
+          </article>
+
+          <article class="plano" aria-labelledby="plano-manutencao">
+            <h3 class="plano__nome" id="plano-manutencao">Manutenção</h3>
+            <p class="plano__preco">R$ 49,00<small>/mês</small> <span>opcional</span></p>
+            <ul class="plano__itens">
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Atualização de textos</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Atualização de fotos</li>
+              <li><svg aria-hidden="true"><use href="#icone-check"/></svg>Atualização de preços</li>
+            </ul>
+            <a class="botao botao--azul" href="#contato" data-plano="Manutenção">Solicitar plano<span class="visualmente-oculto"> Manutenção</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TELA 4: CONTATO (RF05, RF06, RF07) ===== -->
+    <section class="secao" id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <header class="secao__cabecalho">
+          <h2 id="contato-titulo">Fale com a gente</h2>
+          <p>Solicite um orçamento e tire suas dúvidas.</p>
+        </header>
+
+        <div class="contato">
+          <form class="formulario" id="formulario-contato" novalidate aria-describedby="formulario-aviso">
+            <p class="formulario__aviso" id="formulario-aviso">Todos os campos marcados com <span aria-hidden="true">*</span><span class="visualmente-oculto">asterisco</span> são obrigatórios.</p>
+
+            <p class="formulario__plano" id="plano-escolhido" hidden></p>
+            <input type="hidden" name="plano" id="campo-plano">
+
+            <div class="campo">
+              <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+              <input type="text" id="nome" name="nome" autocomplete="name" required
+                     placeholder="Ex.: Maria da Silva" aria-describedby="erro-nome">
+              <p class="campo__erro" id="erro-nome" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="email">E-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required
+                     placeholder="Ex.: maria@email.com" aria-describedby="erro-email">
+              <p class="campo__erro" id="erro-email" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="whatsapp">WhatsApp <span aria-hidden="true">*</span></label>
+              <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="numeric" required
+                     placeholder="(51) 99999-9999" maxlength="15" aria-describedby="erro-whatsapp">
+              <p class="campo__erro" id="erro-whatsapp" aria-live="polite"></p>
+            </div>
+
+            <div class="campo">
+              <label for="negocio">Tipo de negócio <span aria-hidden="true">*</span></label>
+              <select id="negocio" name="negocio" required aria-describedby="erro-negocio">
+                <option value="">Selecione uma opção</option>
+                <option>Salão de beleza</option>
+                <option>Clínica</option>
+                <option>Academia</option>
+                <option>Autoescola</option>
+                <option>Estúdio de tatuagem</option>
+                <option>Outro</option>
+              </select>
+              <p class="campo__erro" id="erro-negocio" aria-live="polite"></p>
+            </div>
+
+            <button class="botao botao--azul botao--largo" type="submit">
+              <svg aria-hidden="true"><use href="#icone-enviar"/></svg>
+              Enviar solicitação
+            </button>
+
+            <p class="formulario__sucesso" id="formulario-sucesso" role="status" tabindex="-1" hidden></p>
+          </form>
+
+          <aside class="whatsapp-box" aria-labelledby="whatsapp-titulo">
+            <svg class="whatsapp-box__icone" aria-hidden="true"><use href="#icone-whatsapp"/></svg>
+            <h3 id="whatsapp-titulo">Ou fale direto pelo WhatsApp</h3>
+            <p>Atendimento de segunda a sexta, das 9h às 18h.</p>
+            <a class="botao botao--whatsapp js-whatsapp"
+               href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20Farol%20Digital!%20Gostaria%20de%20um%20or%C3%A7amento."
+               target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true"><use href="#icone-whatsapp"/></svg>
+              Conversar agora<span class="visualmente-oculto"> (abre o WhatsApp em nova aba)</span>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ (RF08) ===== -->
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <div class="rodape__marca">
+        <a href="#inicio" class="logo logo--claro" aria-label="Farol Digital, voltar ao início">
+          <img src="img/farol-icone.svg" alt="" width="40" height="40">
+          <span class="logo__texto">Farol <span class="logo__destaque">Digital</span></span>
+        </a>
+        <p>Landing pages que geram clientes.</p>
+      </div>
+
+      <div>
+        <h2 class="rodape__titulo">Contato</h2>
+        <address>
+          <ul class="rodape__lista">
+            <li><svg aria-hidden="true"><use href="#icone-whatsapp"/></svg><a class="js-whatsapp" href="https://wa.me/5551999999999" target="_blank" rel="noopener noreferrer">(51) 99999-9999</a></li>
+            <li><svg aria-hidden="true"><use href="#icone-email"/></svg><a href="mailto:contato@faroldigital.com.br">contato@faroldigital.com.br</a></li>
+            <li><svg aria-hidden="true"><use href="#icone-local"/></svg>Canoas, RS</li>
+          </ul>
+        </address>
+      </div>
+
+      <div>
+        <h2 class="rodape__titulo">Redes sociais</h2>
+        <ul class="rodape__redes">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Farol Digital (abre em nova aba)"><svg aria-hidden="true"><use href="#icone-instagram"/></svg></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Farol Digital (abre em nova aba)"><svg aria-hidden="true"><use href="#icone-facebook"/></svg></a></li>
+          <li><a class="js-whatsapp" href="https://wa.me/5551999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Farol Digital (abre em nova aba)"><svg aria-hidden="true"><use href="#icone-whatsapp"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="rodape__copy">&copy; <span id="ano-atual">2026</span> Farol Digital. Projeto acadêmico, agência fictícia.</p>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp (RF07) -->
+  <a class="whatsapp-flutuante js-whatsapp" href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20Farol%20Digital!%20Gostaria%20de%20um%20or%C3%A7amento."
+     target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp (abre em nova aba)">
+    <svg aria-hidden="true"><use href="#icone-whatsapp"/></svg>
+  </a>
+
+  <!-- Janela com a prévia de cada modelo (RF03) -->
+  <dialog class="modal" id="modal-modelo" aria-labelledby="modal-titulo">
+    <div class="modal__cabecalho">
+      <h2 id="modal-titulo">Modelo</h2>
+      <button class="modal__fechar" type="button" id="modal-fechar" aria-label="Fechar prévia do modelo">&times;</button>
+    </div>
+    <div class="modal__corpo" id="modal-corpo"></div>
+  </dialog>
+</body>
+</html>
