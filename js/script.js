@@ -249,9 +249,28 @@ function iniciarFormulario() {
       return;
     }
 
-    // Sem back-end no escopo do projeto: os dados não são enviados nem armazenados.
-    const primeiroNome = formulario.elements.nome.value.trim().split(" ")[0];
-    sucesso.textContent = `Obrigado, ${primeiroNome}! Recebemos sua solicitação e entraremos em contato pelo WhatsApp ou e-mail informado.`;
+    // Sem back-end no escopo do projeto: o pedido segue para o WhatsApp da
+    // Farol Digital com os dados preenchidos e os detalhes do plano escolhido.
+    const dados = {
+      nome: formulario.elements.nome.value.trim(),
+      email: formulario.elements.email.value.trim(),
+      whatsapp: formulario.elements.whatsapp.value.trim(),
+      negocio: formulario.elements.negocio.value,
+      plano: formulario.elements.plano.value
+    };
+    const linkWhatsApp = montarLinkWhatsApp(dados);
+
+    // Abre o WhatsApp em nova aba (o clique em "Enviar" permite abrir a janela)
+    const janela = window.open(linkWhatsApp, "_blank", "noopener");
+
+    const primeiroNome = dados.nome.split(" ")[0];
+    sucesso.textContent = `Obrigado, ${primeiroNome}! Abrimos o WhatsApp com o seu pedido de orçamento. É só tocar em enviar na conversa. `;
+    const link = document.createElement("a");
+    link.href = linkWhatsApp;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = janela ? "Não abriu? Clique aqui." : "Clique aqui para abrir o WhatsApp.";
+    sucesso.appendChild(link);
     sucesso.hidden = false;
     sucesso.focus();
 
@@ -259,6 +278,44 @@ function iniciarFormulario() {
     document.getElementById("plano-escolhido").hidden = true;
     campos.forEach(limparErro);
   });
+}
+
+/* ---------- Mensagem de orçamento para o WhatsApp (RF07) ---------- */
+const WHATSAPP_FAROL = "5551993216670";
+
+/* Lê nome, preço e itens do plano direto do cartão na seção de planos */
+function detalharPlano(nomePlano) {
+  const botao = Array.from(document.querySelectorAll("[data-plano]"))
+    .find((b) => b.dataset.plano === nomePlano);
+  const cartao = botao && botao.closest(".plano");
+  if (!cartao) return null;
+
+  const preco = cartao.querySelector(".plano__preco").textContent.replace(/\s+/g, " ").trim();
+  const itens = Array.from(cartao.querySelectorAll(".plano__itens li"))
+    .map((li) => li.textContent.trim());
+  return { nome: nomePlano, preco, itens };
+}
+
+function montarLinkWhatsApp(dados) {
+  const linhas = [
+    "Olá, Farol Digital! Gostaria de um orçamento.",
+    "",
+    "*Nome:* " + dados.nome,
+    "*E-mail:* " + dados.email,
+    "*WhatsApp:* " + dados.whatsapp,
+    "*Tipo de negócio:* " + dados.negocio
+  ];
+
+  const plano = detalharPlano(dados.plano);
+  if (plano) {
+    linhas.push("", "*Plano de interesse:* " + plano.nome + " (" + plano.preco + ")");
+    plano.itens.forEach((item) => linhas.push("- " + item));
+    linhas.push("", "Podem me apresentar todos os detalhes do plano?");
+  } else {
+    linhas.push("", "Ainda não escolhi um plano. Podem me apresentar as opções?");
+  }
+
+  return "https://wa.me/" + WHATSAPP_FAROL + "?text=" + encodeURIComponent(linhas.join("\n"));
 }
 
 function validarCampo(campo) {
